@@ -4,7 +4,7 @@ class Prune < Formula
   homepage "https://prune.gh0styx.com"
   url "https://github.com/gh0styx/prune/archive/refs/tags/cli-v0.1.2.tar.gz"
   sha256 "a84220c42789677fe2c794b865d0f3ce19b638a84b89c13f76bffa4670d16a91"
-  license "GPL-3.0-only"
+  license "MIT"
 
   depends_on xcode: ["16.0", :build]
   depends_on macos: :ventura
