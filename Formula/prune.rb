@@ -14,8 +14,7 @@ class Prune < Formula
       # Xcode's default build backend can invoke dsymutil, which Homebrew's build sandbox may refuse.
       system "swift", "build", "--disable-sandbox", "--build-system", "native",
              "--configuration", "release", "-Xswiftc", "-gnone"
-      products = Utils.safe_popen_read("swift", "build", "--show-bin-path", "--build-system", "native", "--configuration", "release").strip
-      bin.install Pathname(products)/"prune"
+      bin.install ".build/release/prune"
     end
   end
 
